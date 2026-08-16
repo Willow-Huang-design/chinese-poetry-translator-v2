@@ -1,0 +1,15 @@
+# Environment variables and secrets
+.env
+
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+venv/
+
+# Local third-party assets and logs
+vendor/
+*.log
+
+# Local test and sample files
+sample_image.jpg
+test_audio.wav

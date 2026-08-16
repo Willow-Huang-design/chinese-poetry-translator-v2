@@ -1,0 +1,7 @@
+gradio
+openai
+python-dotenv
+Pillow
+openai-whisper
+pypinyin
+rich
